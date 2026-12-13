@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Components &amp; Features &middot; Siddhanth Shedge</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <section class="page-heading">
+        <div class="container">
+            <p class="eyebrow">Data Visualisation CA 2</p>
+            <h1>Components &amp; features</h1>
+            <p class="mb-0">Siddhanth Shedge &middot; X00215164</p>
+        </div>
+    </section>
+
+    <main class="container py-5">
+
+        <h2 class="h3">Website URL</h2>
+        <p>https://x00215164.github.io/DataVisCA2/</p>
+
+        <h2 class="h3 mt-5">1. Bootstrap components used</h2>
+        <table class="table table-hover">
+            <thead>
+                <tr>
+                    <th>Component</th>
+                    <th>Where</th>
+                    <th>Why (UX reasoning)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Sidebar navigation (list-group + sticky-top)</td>
+                    <td>Left of the page on tablet and desktop</td>
+                    <td>The navigation bar stays on screen when you scroll, so you can always see which page you're on.
+                    </td>
+                </tr>
+                <tr>
+                    <td>ScrollSpy</td>
+                    <td>Sidebar</td>
+                    <td>The menu marks the section you're currently reading, which covers visibility of system status.
+                    </td>
+                </tr>
+                <tr>
+                    <td>Navbar with collapse</td>
+                    <td>Phones</td>
+                    <td>On phones and other small screens, the sidebar turns into a standard collapsible menu.</td>
+                </tr>
+                <tr>
+                    <td>Grid system (container, row, col-*, g-*)</td>
+                    <td>Every section</td>
+                    <td>The layout adjusts to fit phones, tablets and desktops.</td>
+                </tr>
+                <tr>
+                    <td>Buttons and button group</td>
+                    <td>Hero, sidebar, project filters</td>
+                    <td>Each area of the page has one obvious main button, following the Clear Primary Actions pattern.
+                    </td>
+                </tr>
+                <tr>
+                    <td>Modal (x2)</td>
+                    <td>Contact info modal, project details modal</td>
+                    <td>You can open extra detail when you want it without leaving the page, which is an example of
+                        progressive disclosure..</td>
+                </tr>
+                <tr>
+                    <td>Cards (card-header, card-img-top, card-body, card-footer)</td>
+                    <td>Projects, hobbies</td>
+                    <td>Content is split into matching blocks that are easy to skim, with related items placed close
+                        together. This follows the Gestalt principles of similarity and proximity.</td>
+                </tr>
+                <tr>
+                    <td>Navs &amp; tabs</td>
+                    <td>Education</td>
+                    <td>Shows one year of modules at a time to reduce clutter.</td>
+                </tr>
+                <tr>
+                    <td>Table (table-hover)</td>
+                    <td>Education grades</td>
+                    <td>Modules and grades are laid out clearly, and each row highlights when you hover over it so you
+                        don't lose your place..</td>
+                </tr>
+                <tr>
+                    <td>List group</td>
+                    <td>Sidebar, education summary, contact details, contact modal</td>
+                    <td>Groups related details under clear headings.</td>
+                </tr>
+                <tr>
+                    <td>Accordion</td>
+                    <td>Work experience</td>
+                    <td>Progressive disclosure of each role's details.</td>
+                </tr>
+                <tr>
+                    <td>Forms (form-control, form-select, form-check, validation)</td>
+                    <td>Contact</td>
+                    <td>Every field has a label, and required fields are marked. If something goes wrong, the error
+                        message appears right beside the field. This helps people avoid mistakes and fix them when they
+                        happen.
+                    </td>
+                </tr>
+                <tr>
+                    <td>Alert</td>
+                    <td>Contact form</td>
+                    <td>Confirms the message passed validation.</td>
+                </tr>
+                <tr>
+                    <td>Bootstrap Icons</td>
+                    <td>Throughout</td>
+                    <td>People can tell what each item is at a glance from icons they already know. This draws on
+                        recognition rather than recall.</td>
+                </tr>
+                <tr>
+                    <td>Utilities (spacing, flex, display, img-fluid, rounded, text-center, visually-hidden)</td>
+                    <td>Throughout</td>
+                    <td>The page uses even spacing and alignment, images resize to fit the screen, and elements have
+                        labels for screen readers.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="h3 mt-5">2. My own JavaScript features (separate from Bootstrap)</h2>
+        <table class="table table-hover">
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>What it does</th>
+                    <th>Dynamic content?</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Project filter + live search + result count</td>
+                    <td>You can filter the project cards with the category buttons or by typing in the search box, and
+                        the cards update as you type. A count shows how many projects match. If nothing matches, a "no
+                        results" message appears. Reset clears the search and the category filter.</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td>Dynamic project modal</td>
+                    <td>There's only one modal on the page, and it's reused for every project. When you click a
+                        project's button, the script reads the title, description and tools from that button's data
+                        attributes and puts them into the modal</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td>Contact form validation and feedback</td>
+                    <td>The script stops the form from submitting normally and runs checkValidity() on every field. Any
+                        errors show up next to the fields they belong to, and focus moves to the first one. Once
+                        everything is valid, the visitor sees a success message that uses their first name, and the form
+                        is cleared.</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td>Hobbies category filter</td>
+                    <td>You can use the drop-down to show every hobby, or only the sport ones, or only the business
+                        ones.</td>
+                    <td>Yes</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="h3 mt-5">3. UX principles applied</h2>
+        <ul>
+            <li>The ScrollSpy sidebar, the live result count and the success alert all show the user what the system is
+                doing (visibility of system status).</li>
+            <li>Required fields are marked, validation messages appear next to the fields they relate to, and focus
+                jumps to the first error. These cover error prevention and recovery.</li>
+            <li>For user control and freedom, the filters have a Reset button and every modal can be closed.</li>
+            <li>Navy and lime are used the same way across the whole site, and every section opens with a numbered
+                label, which keeps things consistent (consistency and standards).</li>
+            <li>The design leaves plenty of white space, and tabs, an accordion and modals keep detail hidden until
+                someone asks for it (aesthetic and minimalist design).</li>
+            <li>Several Gestalt principles are at work. Cards, tiles and list groups use proximity and similarity. The
+                name and photo in the hero section are the focal point. The dark sidebar and panels stand out against
+                the light page as figure against ground.</li>
+            <li>The site was tested at phone, tablet and desktop sizes. For accessibility it has alt text, labels and
+                aria attributes, and the controls work with a keyboard.</li>
+        </ul>
+
+    </main>
+</body>
+
+</html>
