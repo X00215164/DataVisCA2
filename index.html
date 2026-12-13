@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Portfolio of Siddhanth Shedge, Computing with AI and Machine Learning student at TU Dublin.">
+    <title>Siddhanth Shedge &middot; Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/myScripts.js"></script>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark site-nav sticky-top d-md-none" aria-label="Mobile navigation">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Sid<span class="brand-dot">.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+                aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#about">01 About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">02 Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">03 Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">04 Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">05 Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#achievements">06 Achievements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">07 Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#hobbies">08 Hobbies</a></li>
+                    <li class="nav-item my-3">
+                        <button type="button" class="btn btn-accent" data-bs-toggle="modal"
+                            data-bs-target="#contactModal">
+                            <i class="bi bi-person-lines-fill"></i> Contact info
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="row g-4 align-items-start">
+
+            <aside class="col-md-3 d-none d-md-block sticky-top sidebar">
+                <a href="#home" class="side-brand">
+                    <span class="monogram">SS</span>
+                    <strong>Siddhanth Shedge</strong>
+                    <small>Computing &middot; AI &amp; ML</small>
+                </a>
+
+                <div id="sideNav" class="list-group side-list">
+                    <a class="list-group-item" href="#about"><span>01</span> About</a>
+                    <a class="list-group-item" href="#education"><span>02</span> Education</a>
+                    <a class="list-group-item" href="#skills"><span>03</span> Skills</a>
+                    <a class="list-group-item" href="#projects"><span>04</span> Projects</a>
+                    <a class="list-group-item" href="#experience"><span>05</span> Experience</a>
+                    <a class="list-group-item" href="#achievements"><span>06</span> Achievements</a>
+                    <a class="list-group-item" href="#contact"><span>07</span> Contact</a>
+                    <a class="list-group-item" href="#hobbies"><span>08</span> Hobbies</a>
+                </div>
+
+                <button type="button" class="btn btn-accent w-100 mt-4" data-bs-toggle="modal"
+                    data-bs-target="#contactModal">
+                    <i class="bi bi-person-lines-fill"></i> Contact info
+                </button>
+                <p class="side-note">Dublin, Ireland &middot; Open to graduate roles</p>
+            </aside>
+
+            <main class="col-md-9" id="main">
+
+                <section id="home" class="home-hero">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-xl-7">
+                            <p class="eyebrow">Final-year student &middot; TU Dublin &middot; X00215164</p>
+                            <h1>Siddhanth<br><span class="name-accent">Shedge</span></h1>
+                            <p class="lead hero-lead">
+                                BSc (Hons) Computing with AI &amp; Machine Learning. I build data-driven projects
+                                and Django web apps, and I bring real business experience from warehouse,
+                                sales and e-commerce work.
+                            </p>
+                            <div class="d-flex gap-3 flex-wrap">
+                                <a class="btn btn-accent btn-lg" href="#projects">See my projects</a>
+                                <button type="button" class="btn btn-outline-dark btn-lg" data-bs-toggle="modal"
+                                    data-bs-target="#contactModal">
+                                    Contact info
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-xl-5">
+                            <div class="hero-image-wrap">
+                                <img src="images/hero.jpeg" class="img-fluid hero-image" alt="">
+                                <div class="float-card">
+                                    <span class="float-icon"><i class="bi bi-mortarboard-fill"></i></span>
+                                    <div>
+                                        <strong>Graduating June 2027</strong>
+                                        <small>Open to graduate roles</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stats-strip mt-5">
+                        <div class="row gy-3 text-center">
+                            <div class="col-4"><strong>2:1</strong><span>Expected honours</span></div>
+                            <div class="col-4"><strong>2027</strong><span>Graduating June</span></div>
+                            <div class="col-4"><strong>3&times;</strong><span>Golden Boot</span></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="about" class="topics">
+                    <p class="eyebrow">01 &middot; About me</p>
+                    <h2 class="section-title">A bit about <em>me</em></h2>
+                    <div class="row g-4 mt-1 align-items-center">
+                        <div class="col-xl-7">
+                            <p>
+                                I'm a final-year Computing student at TU Dublin, specialising in AI and Machine
+                                Learning.
+                            </p>
+                            <p>
+                                My experience includes academic web development projects, running my own online
+                                stores, and working in warehouse operations and sales.
+                            </p>
+                            <p>
+                                I'm looking for a graduate role where I can contribute technical skills, practical
+                                business experience and a real willingness to learn.
+                            </p>
+                        </div>
+                        <div class="col-xl-5">
+                            <div class="row g-3">
+                                <div class="col-6">
+                                    <div class="feature-tile text-center">
+                                        <span class="feature-icon"><i class="bi bi-cpu"></i></span>
+                                        <h3>AI &amp; ML</h3>
+                                        <p>My specialisation</p>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="feature-tile text-center">
+                                        <span class="feature-icon"><i class="bi bi-code-slash"></i></span>
+                                        <h3>Django</h3>
+                                        <p>Web apps</p>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="feature-tile text-center">
+                                        <span class="feature-icon"><i class="bi bi-shop"></i></span>
+                                        <h3>Shopify</h3>
+                                        <p>My own stores</p>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="feature-tile text-center">
+                                        <span class="feature-icon"><i class="bi bi-people-fill"></i></span>
+                                        <h3>Teamwork</h3>
+                                        <p>Work + study</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="education" class="topics">
+                    <p class="eyebrow">02 &middot; Education</p>
+                    <h2 class="section-title">Education &amp; <em>modules</em></h2>
+                    <div class="row g-4 mt-1">
+                        <div class="col-xl-4">
+                            <ul class="list-group">
+                                <li class="list-group-item active" aria-current="true"><i class="bi bi-building"></i> TU
+                                    Dublin, Tallaght</li>
+                                <li class="list-group-item"><strong>BSc (Hons) Computing with AI &amp; Machine
+                                        Learning</strong></li>
+                                <li class="list-group-item">2023 &ndash; 2027 &middot; Graduating June 2027</li>
+                                <li class="list-group-item">Expected classification: <strong>2:1 Honours</strong></li>
+                            </ul>
+                        </div>
+                        <div class="col-xl-8">
+                            <p>Select a year to see my modules and grades.</p>
+                            <nav>
+                                <div class="nav nav-tabs" id="nav-tab" role="tablist">
+                                    <a class="nav-link active" id="nav-year4-tab" data-bs-toggle="tab" href="#nav-year4"
+                                        role="tab" aria-controls="nav-year4" aria-selected="true">Year 4</a>
+                                    <a class="nav-link" id="nav-year3-tab" data-bs-toggle="tab" href="#nav-year3"
+                                        role="tab" aria-controls="nav-year3" aria-selected="false">Year 3</a>
+                                    <a class="nav-link" id="nav-year2-tab" data-bs-toggle="tab" href="#nav-year2"
+                                        role="tab" aria-controls="nav-year2" aria-selected="false">Year 2</a>
+                                    <a class="nav-link" id="nav-year1-tab" data-bs-toggle="tab" href="#nav-year1"
+                                        role="tab" aria-controls="nav-year1" aria-selected="false">Year 1</a>
+                                </div>
+                            </nav>
+                            <div class="tab-content" id="nav-tabContent">
+                                <div class="tab-pane fade show active" id="nav-year4" role="tabpanel"
+                                    aria-labelledby="nav-year4-tab">
+                                    <table class="table table-hover mt-3">
+                                        <thead>
+                                            <tr>
+                                                <th>Module</th>
+                                                <th>Semester</th>
+                                                <th>Grade</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Data Visualisation</td>
+                                                <td>1</td>
+                                                <td>In progress</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Language Models &amp; NLP Applications</td>
+                                                <td>1</td>
+                                                <td>In progress</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Ethics &amp; IT/Data Governance</td>
+                                                <td>1</td>
+                                                <td>In progress</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Final Project (AI &amp; ML)</td>
+                                                <td>1</td>
+                                                <td>In progress</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Deep Learning &amp; ML Ops</td>
+                                                <td>1</td>
+                                                <td>In progress</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Enterprise Performance Architecture</td>
+                                                <td>1</td>
+                                                <td>In progress</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div class="tab-pane fade" id="nav-year3" role="tabpanel"
+                                    aria-labelledby="nav-year3-tab">
+                                    <table class="table table-hover mt-3">
+                                        <thead>
+                                            <tr>
+                                                <th>Module</th>
+                                                <th>Semester</th>
+                                                <th>Grade</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Operating Systems</td>
+                                                <td>1</td>
+                                                <td>B</td>
+                                            </tr>
+                                            <tr>
+                                                <td>AI: Theory to Practice</td>
+                                                <td>1</td>
+                                                <td>A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Big Data Technologies</td>
+                                                <td>1</td>
+                                                <td>B</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Digital Transformation</td>
+                                                <td>1</td>
+                                                <td>A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Server-Side Web Development</td>
+                                                <td>1</td>
+                                                <td>B</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div class="tab-pane fade" id="nav-year2" role="tabpanel"
+                                    aria-labelledby="nav-year2-tab">
+                                    <table class="table table-hover mt-3">
+                                        <thead>
+                                            <tr>
+                                                <th>Module</th>
+                                                <th>Semester</th>
+                                                <th>Grade</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Software Quality Assurance &amp; Testing</td>
+                                                <td>1</td>
+                                                <td>B</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Network Fundamentals</td>
+                                                <td>1</td>
+                                                <td>A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Advanced Database Technologies</td>
+                                                <td>1</td>
+                                                <td>B</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Discrete Mathematics 2</td>
+                                                <td>1</td>
+                                                <td>A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Client-Side Web Development</td>
+                                                <td>1</td>
+                                                <td>A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Software Development 3</td>
+                                                <td>1</td>
+                                                <td>A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Information Security</td>
+                                                <td>2</td>
+                                                <td>B</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Database Administration &amp; Analysis</td>
+                                                <td>2</td>
+                                                <td>B</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Software Development 4</td>
+                                                <td>2</td>
+                                                <td>A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Management Science</td>
+                                                <td>2</td>
+                                                <td>A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Routing &amp; Switching Essentials</td>
+                                                <td>2</td>
+                                                <td>A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Project</td>
+                                                <td>2</td>
+                                                <td>A</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div class="tab-pane fade" id="nav-year1" role="tabpanel"
+                                    aria-labelledby="nav-year1-tab">
+                                    <table class="table table-hover mt-3">
+                                        <thead>
+                                            <tr>
+                                                <th>Module</th>
+                                                <th>Semester</th>
+                                                <th>Grade</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Software Development 1</td>
+                                                <td>1</td>
+                                                <td>A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Discrete Mathematics 1</td>
+                                                <td>1</td>
+                                                <td>A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Critical Skills Development</td>
+                                                <td>1</td>
+                                                <td>A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Computer Architecture</td>
+                                                <td>1</td>
+                                                <td>B</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Visual Design &amp; User Experience</td>
+                                                <td>1</td>
+                                                <td>A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Business &amp; Information Systems</td>
+                                                <td>1</td>
+                                                <td>C</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Social Media Communications</td>
+                                                <td>2</td>
+                                                <td>B</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Database Fundamentals</td>
+                                                <td>2</td>
+                                                <td>C</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Statistics</td>
+                                                <td>2</td>
+                                                <td>A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Software Development 2</td>
+                                                <td>2</td>
+                                                <td>A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Systems Analysis</td>
+                                                <td>2</td>
+                                                <td>C</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Operating Systems Fundamentals</td>
+                                                <td>2</td>
+                                                <td>B</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="skills" class="topics">
+                    <p class="eyebrow">03 &middot; Skills</p>
+                    <h2 class="section-title">Technical <em>skills</em></h2>
+                    <div class="row g-4 mt-1">
+                        <div class="col-lg-6 col-xl-4">
+                            <article class="feature-tile h-100">
+                                <span class="feature-icon"><i class="bi bi-terminal-fill"></i></span>
+                                <h3>Programming</h3>
+                                <p>Python, Java, JavaScript and SQL.</p>
+                            </article>
+                        </div>
+                        <div class="col-lg-6 col-xl-4">
+                            <article class="feature-tile h-100">
+                                <span class="feature-icon"><i class="bi bi-globe2"></i></span>
+                                <h3>Web development</h3>
+                                <p>Django and backend development through academic projects.</p>
+                            </article>
+                        </div>
+                        <div class="col-lg-6 col-xl-4">
+                            <article class="feature-tile h-100">
+                                <span class="feature-icon"><i class="bi bi-graph-up-arrow"></i></span>
+                                <h3>AI &amp; data</h3>
+                                <p>Foundational knowledge of machine learning and data analysis.</p>
+                            </article>
+                        </div>
+                        <div class="col-lg-6 col-xl-4">
+                            <article class="feature-tile h-100">
+                                <span class="feature-icon"><i class="bi bi-git"></i></span>
+                                <h3>Development tools</h3>
+                                <p>Git and GitHub.</p>
+                            </article>
+                        </div>
+                        <div class="col-lg-6 col-xl-4">
+                            <article class="feature-tile h-100">
+                                <span class="feature-icon"><i class="bi bi-router-fill"></i></span>
+                                <h3>Networking</h3>
+                                <p>Subnetting, routing, switching and network security fundamentals.</p>
+                            </article>
+                        </div>
+                        <div class="col-lg-6 col-xl-4">
+                            <article class="feature-tile h-100">
+                                <span class="feature-icon"><i class="bi bi-briefcase-fill"></i></span>
+                                <h3>Business</h3>
+                                <p>Shopify, Meta advertising, stock control and customer service.</p>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="projects" class="topics">
+                    <p class="eyebrow">04 &middot; Projects</p>
+                    <h2 class="section-title">Things I've <em>built</em></h2>
+                    <p class="section-intro mt-3">Filter by type or search by tool. Select a project for more detail.
+                    </p>
+
+                    <div class="filters d-flex flex-wrap gap-3 justify-content-between align-items-center">
+                        <div class="btn-group filter-group flex-wrap" role="group" aria-label="Filter projects">
+                            <button class="btn btn-dark active" type="button" data-filter="all"
+                                aria-pressed="true">All</button>
+                            <button class="btn btn-outline-dark" type="button" data-filter="ai" aria-pressed="false">AI
+                                &amp; data</button>
+                            <button class="btn btn-outline-dark" type="button" data-filter="web"
+                                aria-pressed="false">Web</button>
+                            <button class="btn btn-outline-dark" type="button" data-filter="business"
+                                aria-pressed="false">Business</button>
+                        </div>
+                        <div class="d-flex gap-2 align-items-center search-wrap">
+                            <label for="projectSearch" class="visually-hidden">Search projects</label>
+                            <input class="form-control" id="projectSearch" type="search"
+                                placeholder="Search e.g. Django, Python">
+                            <button class="btn btn-outline-dark" type="button" id="resetFilters">Reset</button>
+                        </div>
+                    </div>
+                    <p id="resultCount" class="result-count" role="status" aria-live="polite"></p>
+
+                    <div class="row g-4" id="projectGrid">
+
+                        <div class="col-lg-6 project-item" data-category="ai"
+                            data-search="baseball player performance prediction python pandas jupyter notebook random forest year 4">
+                            <div class="card h-100 project-card">
+                                <div class="card-header"><i class="bi bi-bar-chart-line-fill"></i> AI &amp; data
+                                    &middot; Year 4 &middot; In progress</div>
+                                <div class="card-body">
+                                    <h3 class="card-title">Baseball Player Performance Prediction</h3>
+                                    <p class="card-text">Can a Random Forest predict next season's batting average
+                                        better than last season's average?</p>
+                                </div>
+                                <div class="card-footer">
+                                    <button class="btn btn-outline-dark" type="button" data-bs-toggle="modal"
+                                        data-bs-target="#projectModal"
+                                        data-title="Baseball Player Performance Prediction"
+                                        data-description="An academic project, in progress, to predict future baseball player performance using historical player statistics. I'm testing whether a Random Forest model predicts a player's next-season batting average better than simply using their previous season's average."
+                                        data-tools="Python, Pandas, Jupyter Notebook, Random Forest">View
+                                        details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 project-item" data-category="ai"
+                            data-search="cnn image classifier deep learning sports bats python year 4">
+                            <div class="card h-100 project-card">
+                                <div class="card-header"><i class="bi bi-images"></i> AI &amp; data &middot; Year 4
+                                </div>
+                                <div class="card-body">
+                                    <h3 class="card-title">CNN Sports-Bat Image Classifier</h3>
+                                    <p class="card-text">A convolutional neural network that classifies four kinds of
+                                        sports bat from images.</p>
+                                </div>
+                                <div class="card-footer">
+                                    <button class="btn btn-outline-dark" type="button" data-bs-toggle="modal"
+                                        data-bs-target="#projectModal" data-title="CNN Sports-Bat Image Classifier"
+                                        data-description="For my Deep Learning and ML Ops module I collected over 1,000 images of cricket bats, baseball bats, table tennis bats and pickleball paddles, and trained a convolutional neural network to tell them apart."
+                                        data-tools="Python, TensorFlow / Keras, CNNs">View details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 project-item" data-category="ai"
+                            data-search="odi cricket tableau dashboard data visualisation year 4">
+                            <div class="card h-100 project-card">
+                                <div class="card-header"><i class="bi bi-pie-chart-fill"></i> AI &amp; data &middot;
+                                    Year 4</div>
+                                <div class="card-body">
+                                    <h3 class="card-title">What Wins an ODI Cricket Match?</h3>
+                                    <p class="card-text">An interactive Tableau dashboard exploring what helps a team
+                                        win one-day internationals.</p>
+                                </div>
+                                <div class="card-footer">
+                                    <button class="btn btn-outline-dark" type="button" data-bs-toggle="modal"
+                                        data-bs-target="#projectModal" data-title="What Wins an ODI Cricket Match?"
+                                        data-description="An interactive Tableau dashboard for my Data Visualisation module, built from a single ODI dataset. Users can explore how factors like the toss and batting first or second relate to winning."
+                                        data-tools="Tableau, data cleaning, dashboard design">View details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 project-item" data-category="web"
+                            data-search="event ticket booking django stripe vouchers seats movies concerts sport css">
+                            <div class="card h-100 project-card">
+                                <div class="card-header"><i class="bi bi-ticket-perforated-fill"></i> Web &middot;
+                                    Academic project</div>
+                                <div class="card-body">
+                                    <h3 class="card-title">Event Ticket Booking Application</h3>
+                                    <p class="card-text">A ticket booking website for movies, concerts and sporting
+                                        events, with Stripe payments.</p>
+                                </div>
+                                <div class="card-footer">
+                                    <button class="btn btn-outline-dark" type="button" data-bs-toggle="modal"
+                                        data-bs-target="#projectModal" data-title="Event Ticket Booking Application"
+                                        data-description="I developed a ticket booking website covering movies, concerts and sporting events. I built the voucher functionality and integrated Stripe for payment processing, along with event selection, seat selection, booking functionality and form handling. I also contributed to the CSS styling to improve the layout and appearance."
+                                        data-tools="Django, Stripe, CSS">View details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 project-item" data-category="web"
+                            data-search="bike rental web application django team project github database booking">
+                            <div class="card h-100 project-card">
+                                <div class="card-header"><i class="bi bi-bicycle"></i> Web &middot; Team project</div>
+                                <div class="card-body">
+                                    <h3 class="card-title">Bike Rental Web Application</h3>
+                                    <p class="card-text">A Django app where users register, log in and book bikes, built
+                                        with another student.</p>
+                                </div>
+                                <div class="card-footer">
+                                    <button class="btn btn-outline-dark" type="button" data-bs-toggle="modal"
+                                        data-bs-target="#projectModal" data-title="Bike Rental Web Application"
+                                        data-description="Working with another student, I developed a Django application allowing users to register, log in and book bikes. I contributed to database planning and the backend functionality for bookings and bike availability, and we used GitHub to track changes and coordinate our work."
+                                        data-tools="Django, Git and GitHub">View details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 project-item" data-category="business"
+                            data-search="shopify e-commerce online store meta ads suppliers business">
+                            <div class="card h-100 project-card">
+                                <div class="card-header"><i class="bi bi-cart-fill"></i> Business &middot;
+                                    2022&ndash;2024</div>
+                                <div class="card-body">
+                                    <h3 class="card-title">Independent E-Commerce Stores</h3>
+                                    <p class="card-text">Launched and ran my own Shopify stores, from storefront design
+                                        to Meta ad campaigns.</p>
+                                </div>
+                                <div class="card-footer">
+                                    <button class="btn btn-outline-dark" type="button" data-bs-toggle="modal"
+                                        data-bs-target="#projectModal" data-title="Independent E-Commerce Stores"
+                                        data-description="I launched and managed online stores using Shopify, including storefront design and product presentation. I created and tested Meta advertising campaigns, managed advertising spend, reviewed performance data, worked with suppliers and handled order fulfilment."
+                                        data-tools="Shopify, Meta advertising">View details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div id="noResults" class="no-results d-none mt-4">
+                        <h3 class="h5">No projects match that search</h3>
+                        <p class="mb-0">Try another word or press Reset.</p>
+                    </div>
+                </section>
+
+                <section id="experience" class="topics">
+                    <p class="eyebrow">05 &middot; Experience</p>
+                    <h2 class="section-title">Work <em>experience</em></h2>
+                    <p class="section-intro mt-3">Open each role to see what I did.</p>
+                    <div class="accordion mt-4" id="experienceAccordion">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#jobOne" aria-expanded="true" aria-controls="jobOne">
+                                    <i class="bi bi-box-seam-fill me-2"></i> Warehouse &amp; Sales Assistant &middot;
+                                    AquaStyle Bathrooms &middot; 2023&ndash;Present
+                                </button>
+                            </h3>
+                            <div id="jobOne" class="accordion-collapse collapse show"
+                                data-bs-parent="#experienceAccordion">
+                                <div class="accordion-body">
+                                    <ul class="mb-0">
+                                        <li>Support daily warehouse operations, including stock control, inventory
+                                            management and order fulfilment.</li>
+                                        <li>Work with the logistics team to prepare orders and support accurate, timely
+                                            customer deliveries.</li>
+                                        <li>Assist customers with product enquiries and provide advice during the sales
+                                            process.</li>
+                                        <li>Work alongside colleagues across warehouse and sales while balancing
+                                            employment with university study.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#jobTwo" aria-expanded="false" aria-controls="jobTwo">
+                                    <i class="bi bi-shop-window me-2"></i> Independent E-Commerce Projects &middot;
+                                    2022&ndash;2024
+                                </button>
+                            </h3>
+                            <div id="jobTwo" class="accordion-collapse collapse" data-bs-parent="#experienceAccordion">
+                                <div class="accordion-body">
+                                    <ul class="mb-0">
+                                        <li>Launched and managed online stores using Shopify, including storefront
+                                            design and product presentation.</li>
+                                        <li>Created and tested Meta advertising campaigns, managed advertising spend and
+                                            reviewed performance data.</li>
+                                        <li>Worked with suppliers and handled order fulfilment.</li>
+                                        <li>Gained practical experience in the day-to-day responsibilities of running an
+                                            online business.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="achievements" class="topics">
+                    <div class="dark-panel">
+                        <p class="eyebrow">06 &middot; Achievements</p>
+                        <h2 class="section-title">Achievements &amp; <em>training</em></h2>
+                        <div class="row g-4 mt-1" id="achievementAwards">
+                            <div class="col-lg-4">
+                                <div class="award-tile h-100 text-center">
+                                    <i class="bi bi-trophy-fill"></i>
+                                    <h3>3&times; Golden Boot</h3>
+                                    <p>Three-time Golden Boot winner at Terenure FC.</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="award-tile h-100 text-center">
+                                    <i class="bi bi-award-fill"></i>
+                                    <h3>Cisco Networking Academy</h3>
+                                    <p>IoT &amp; Digital Transformation, completed 2025.</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="award-tile h-100 text-center">
+                                    <i class="bi bi-mortarboard-fill"></i>
+                                    <h3>Expected 2:1 Honours</h3>
+                                    <p>BSc (Hons) Computing with AI &amp; ML, June 2027.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="contact" class="topics">
+                    <p class="eyebrow">07 &middot; Contact</p>
+                    <h2 class="section-title">Get in <em>touch</em></h2>
+                    <div class="row g-4 mt-1">
+                        <div class="col-xl-7">
+                            <div class="form-panel">
+                                <p>Fields marked * are required.</p>
+                                <form id="contactForm" class="needs-validation" novalidate>
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label class="form-label" for="fullName">Full name *</label>
+                                            <input class="form-control" id="fullName" name="fullName" type="text"
+                                                minlength="2" required>
+                                            <div class="invalid-feedback">Enter at least 2 characters.</div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="form-label" for="email">Email *</label>
+                                            <input class="form-control" id="email" name="email" type="email"
+                                                placeholder="name@example.com" required>
+                                            <div class="invalid-feedback">Enter a valid email.</div>
+                                        </div>
+                                        <div class="col-12">
+                                            <label class="form-label" for="subject">Reason for contact *</label>
+                                            <select class="form-select" id="subject" name="subject" required>
+                                                <option selected disabled value="">Choose...</option>
+                                                <option>Graduate role</option>
+                                                <option>Internship</option>
+                                                <option>Project collaboration</option>
+                                                <option>General question</option>
+                                            </select>
+                                            <div class="invalid-feedback">Choose a reason.</div>
+                                        </div>
+                                        <div class="col-12">
+                                            <label class="form-label" for="message">Message *</label>
+                                            <textarea class="form-control" id="message" name="message" rows="4"
+                                                minlength="10" required></textarea>
+                                            <div class="invalid-feedback">Enter at least 10 characters.</div>
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="consent"
+                                                    name="consent" required>
+                                                <label class="form-check-label" for="consent">I'm happy to be contacted
+                                                    back by email *</label>
+                                                <div class="invalid-feedback">Please tick this box to continue.</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <button type="submit" class="btn btn-accent">Send message</button>
+                                        </div>
+                                    </div>
+                                </form>
+                                <div id="formSuccess" class="alert alert-success d-none mt-4" role="status"
+                                    tabindex="-1"></div>
+                            </div>
+                        </div>
+
+                        <aside class="col-xl-5">
+                            <ul class="list-group mb-4">
+                                <li class="list-group-item active" aria-current="true">Email</li>
+                                <li class="list-group-item"><i class="bi bi-envelope-fill"></i>
+                                    siddhanthshedge2704@gmail.com</li>
+                            </ul>
+                            <ul class="list-group mb-4">
+                                <li class="list-group-item active" aria-current="true">Phone</li>
+                                <li class="list-group-item"><i class="bi bi-telephone-fill"></i> +353 838 339777</li>
+                            </ul>
+                            <ul class="list-group">
+                                <li class="list-group-item active" aria-current="true">Location</li>
+                                <li class="list-group-item"><i class="bi bi-geo-alt-fill"></i> Dublin, Ireland</li>
+                            </ul>
+                        </aside>
+                    </div>
+                </section>
+
+                <section id="hobbies" class="topics">
+                    <p class="eyebrow">08 &middot; Hobbies &amp; interests</p>
+                    <h2 class="section-title">Outside of <em>computing</em></h2>
+
+                    <div class="football-feature mt-4">
+                        <div class="row g-4 align-items-center">
+                            <div class="col-xl-7">
+                                <p class="eyebrow">Football</p>
+                                <h3>Three Golden Boots</h3>
+                                <p class="mb-0">
+                                    Football has been a big part of my life. Playing for Terenure FC, I've won the
+                                    Golden Boot three times.
+                                </p>
+                            </div>
+                            <div class="col-xl-5">
+                                <img class="img-fluid rounded-4 football-img" src="images/football.jpeg" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex flex-wrap align-items-center gap-3 mt-5 mb-3">
+                        <h3 class="h5 mb-0">More interests</h3>
+                        <select id="hobbySelect" class="form-select" aria-label="Filter interests"
+                            onchange="showHobbyCategory()" style="max-width: 14em;">
+                            <option value="1" selected>All</option>
+                            <option value="2">Sport &amp; fitness</option>
+                            <option value="3">Business</option>
+                        </select>
+                    </div>
+
+                    <div class="row g-4">
+                        <div class="col-lg-8" id="Sport">
+                            <div class="row g-4">
+                                <div class="col-sm-6">
+                                    <div class="card h-100 hobby-card">
+                                        <img src="images/padel.jpeg" class="card-img-top" alt="">
+                                        <div class="card-body">
+                                            <h3 class="card-title"><i class="bi bi-dribbble"></i> Padel</h3>
+                                            <p class="card-text">Fast, social and competitive.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="card h-100 hobby-card">
+                                        <img src="images/hyrox.jpeg" class="card-img-top" alt="">
+                                        <div class="card-body">
+                                            <h3 class="card-title"><i class="bi bi-stopwatch-fill"></i> HYROX training
+                                            </h3>
+                                            <p class="card-text">Running and functional fitness.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4" id="Business">
+                            <div class="card h-100 hobby-card">
+                                <img src="images/business.jpeg" class="card-img-top" alt="">
+                                <div class="card-body">
+                                    <h3 class="card-title"><i class="bi bi-lightbulb-fill"></i> Digital entrepreneurship
+                                    </h3>
+                                    <p class="card-text">Building and growing online businesses.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <footer class="footer-bottom">
+                    <span>&copy; 2026 Siddhanth Shedge &middot; X00215164</span> <a href="#home">Back to top <i
+                            class="bi bi-arrow-up"></i></a>
+                </footer>
+
+            </main>
+        </div>
+    </div>
+
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="h5 mb-0" id="contactModalTitle">Contact Siddhanth</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <ul class="list-group">
+                        <li class="list-group-item"><i class="bi bi-envelope-fill"></i> siddhanthshedge2704@gmail.com
+                        </li>
+                        <li class="list-group-item"><i class="bi bi-telephone-fill"></i> +353 838 339777</li>
+                        <li class="list-group-item"><i class="bi bi-geo-alt-fill"></i> Dublin, Ireland</li>
+                        <li class="list-group-item"><i class="bi bi-person-badge-fill"></i> Student no. X00215164</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content p-4">
+                <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+                <h2 class="h4 mt-2" id="projectModalTitle"></h2>
+                <p id="projectModalDescription"></p>
+                <p class="mb-0"><strong>Tools:</strong> <span id="projectModalTools"></span></p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
